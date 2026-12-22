@@ -1,90 +1,18 @@
-<p align="center">
-  <img src="./assets/hero.svg" alt="Amin Khorasani — Data / AI / Analytics" width="100%" />
-</p>
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png">
+    <img src="./assets/hero-light.png" width="100%" alt="Amin Khorasani. Data, AI and the products built on them. Beside the name, an example driver tree traces a drop in revenue to a drop in conversion.">
+  </picture>
+</h1>
 
-<p align="center">
-  <strong>Data · AI · Analytics · Product Engineering</strong><br/>
-  <sub>Turning messy systems into clear decisions and useful software.</sub>
-</p>
+I'm a Senior Business Data Analyst at Digikala. I work on why a metric moved and what to do about it, and I build the software that answers those questions. Outside work I design and build my own products.
 
-<p align="center">
-  <a href="https://github.com/AminKhorasani?tab=repositories">Repositories</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/AminKhorasani/Poolak">Poolak</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/AminKhorasani/jaeiro">Jaeiro</a>
-</p>
+[Website](https://aminkhorasani.github.io/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/aminkhorasani/) &nbsp;·&nbsp; [All repositories](https://github.com/AminKhorasani?tab=repositories)
 
----
+## Projects
 
-## About
+<p><a href="https://github.com/AminKhorasani/jaeiro"><img src="./assets/jaeiro.png" width="50%" alt="Jaeiro: finding good food in Tehran, together"></a><a href="https://github.com/AminKhorasani/Poolak"><img src="./assets/poolak.png" width="50%" alt="Poolak: personal finance inside Telegram"></a><a href="https://github.com/AminKhorasani/Aydee"><img src="./assets/aydee.png" width="50%" alt="Aydee: a storefront for handmade jewellery"></a><a href="https://github.com/AminKhorasani/Streak"><img src="./assets/streak.png" width="50%" alt="Streak: habit tracking on the Persian calendar"></a><a href="https://github.com/AminKhorasani/SnappFoodTask"><img src="./assets/snappfood.png" width="100%" alt="Restaurant market analysis: collecting, analysing and classifying the restaurants of Rafsanjan"></a></p>
 
-I build at the intersection of **analytics, AI, data systems, and product**.
+## Tools I use
 
-Most of my work starts with an ambiguous problem: a metric that needs explanation, a workflow that should be automated, a backend that needs structure, or an idea that needs to become a real product.
-
-I like building systems that do more than report what happened — they should help explain **why it happened, what matters, and what to do next**.
-
-<p align="center">
-  <img src="./assets/capabilities.svg" alt="How I work" width="100%" />
-</p>
-
----
-
-## Featured work
-
-<a href="https://github.com/AminKhorasani/Poolak">
-  <img src="./assets/project-poolak.svg" alt="Poolak" width="100%" />
-</a>
-
-<br/>
-
-<a href="https://github.com/AminKhorasani/jaeiro">
-  <img src="./assets/project-jaeiro.svg" alt="Jaeiro" width="100%" />
-</a>
-
-<br/>
-
-<a href="https://github.com/AminKhorasani/SnappFoodTask">
-  <img src="./assets/project-snappfood.svg" alt="SnappFood Data Analysis" width="100%" />
-</a>
-
----
-
-## Stack
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=F0F6FC" />
-  <img src="https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=F0F6FC" />
-  <img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=F0F6FC" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=F0F6FC" />
-  <img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=F0F6FC" />
-  <img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=F0F6FC" />
-  <img src="https://img.shields.io/badge/Next.js-0D1117?style=flat-square&logo=nextdotjs&logoColor=F0F6FC" />
-  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=F0F6FC" />
-</p>
-
-<p align="center">
-  Python · SQL · FastAPI · PostgreSQL · Docker · React · Next.js · TypeScript
-</p>
-
----
-
-## GitHub signal
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=AminKhorasani&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF4056&text_color=F0F6FC&icon_color=EF4056&rank_icon=github" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AminKhorasani&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF4056&text_color=F0F6FC" />
-</p>
-
----
-
-## Current direction
-
-> **Analytics as a product.**
-
-I’m especially interested in systems that combine **data, reasoning, and software** into one experience — where an analytical product can detect change, explain drivers, preserve context, and support better decisions.
-
-<p align="center">
-  <sub>0D1117 · 161B22 · F0F6FC · 8B949E · EF4056</sub>
-</p>
+**Data and backend:** Python, SQL, PostgreSQL, FastAPI, Docker<br>**Product:** TypeScript, React, Next.js, Prisma

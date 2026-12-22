@@ -1,0 +1,68 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Profile cards</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500;9..40,800&family=Hanken+Grotesk:wght@400;500;600;700&family=Vazirmatn:wght@800&display=block">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:transparent;font-family:'Hanken Grotesk',sans-serif;-webkit-font-smoothing:antialiased}
+.card{display:none;margin:10px;position:relative;overflow:hidden}
+.tile{width:840px;height:640px;border-radius:36px;padding:0 52px 46px;flex-direction:column;justify-content:flex-end}
+.tile h2{font-size:66px;line-height:1.05;font-weight:700;letter-spacing:-1.5px}
+.tile p{font-size:35px;line-height:1.25;margin-top:10px;font-weight:500}
+.mark{position:absolute}
+#jaeiro{background:#fef5ea;color:#1f1f1f}#jaeiro p{color:#6f6258}
+#jaeiro .mark{height:356px;left:52px;top:56px}
+#jaeiro .fa{position:absolute;right:52px;top:120px;font:800 118px/1.6 Vazirmatn;color:#f07325;direction:rtl}
+#aydee .word{position:absolute;left:462px;top:206px;width:326px}
+#poolak{background:#0d9488;color:#fff}#poolak p{color:#d5fbf4}
+#poolak .mark{right:52px;top:44px;font:800 226px/1.5 Vazirmatn;direction:rtl}
+#poolak svg{position:absolute;inset:0}
+#poolak h2,#poolak p{position:relative}
+#aydee{background:#2b251d;color:#f6f2ea}#aydee p{color:#c9b48c}
+#aydee .mark{height:356px;left:52px;top:56px}
+#streak{background:#1a3532;color:#f1f5f5}#streak p{color:#a7b8b4}
+#streak .mark{left:52px;top:56px;width:356px;height:356px;border-radius:108px;background:#b0f2ca;color:#101913;font:800 215px/356px 'DM Sans';text-align:center}
+#streak .mark i{position:absolute;font:normal 99px/1 'DM Sans',sans-serif;top:33px;right:41px}
+#streak svg{position:absolute;left:452px;top:56px}
+#snappfood{width:1700px;height:300px;border-radius:36px;background:#ff00a6;color:#fff;align-items:center;gap:56px;padding-left:36px}
+#snappfood img{height:270px}
+#snappfood h2{font-size:56px;letter-spacing:-1.2px;line-height:1.1}
+#snappfood p{font-size:35px;margin-top:10px;font-weight:500}
+.hero{margin:0;width:1696px;height:600px;color:var(--ink);--red:#e5304a}
+.hero h1{position:absolute;left:0;top:112px;font-size:142px;line-height:.98;letter-spacing:-5px;font-weight:700}
+.hero p{position:absolute;left:4px;top:428px;font-size:40px;line-height:1.3;color:var(--soft)}
+.hero svg{position:absolute;right:0;top:0}
+.hero text{font-family:'Hanken Grotesk'}
+#hero-light{--ink:#15181c;--soft:#59636e;--line:#c3cad1;--box:#f1f3f5}
+#hero-dark{--ink:#f0f6fc;--soft:#9aa5b1;--line:#434b55;--box:#1a2029}
+</style>
+
+<div class="card hero" id="hero-light"></div>
+<div class="card hero" id="hero-dark"></div>
+
+<div class="card tile" id="jaeiro"><img class="mark" src="logos/jaeiro.png"><div class="fa">جایی‌رو</div><h2>Jaeiro</h2><p>Finding good food in Tehran, together</p></div>
+<div class="card tile" id="poolak"><svg width="840" height="640"></svg><div class="mark">پولک</div><h2>Poolak</h2><p>Personal finance inside Telegram</p></div>
+<div class="card tile" id="aydee"><img class="mark" src="logos/aydee-light.svg"><img class="word" src="logos/aydee-wordmark.svg"><h2>Aydee</h2><p>A storefront for handmade jewellery</p></div>
+<div class="card tile" id="streak"><svg width="388" height="356"></svg><div class="mark">S<i>✳</i></div><h2>Streak</h2><p>Habit tracking on the Persian calendar</p></div>
+<div class="card" id="snappfood"><img src="logos/snappfood.png"><div><h2>Restaurant market analysis</h2><p>Collecting, analysing and classifying the restaurants of Rafsanjan</p></div></div>
+
+<script>
+{
+// Metric driver tree: the red path is the explanation.
+const nodes=[['Revenue','−8%',0,235,1],['Orders','−9%',285,120,1],['Basket size','+1%',285,350,0],['Visitors','0%',570,20,0],['Conversion','−9%',570,220,1]];
+const links=[[0,2],[1,3],[0,1],[1,4]],w=230,h=112;
+const tree=`<svg width="802" height="600">${links.map(([a,b])=>{const A=nodes[a],B=nodes[b],x=A[2]+w,y=A[3]+h/2,X=B[2],Y=B[3]+h/2,m=(x+X)/2,r=A[4]&&B[4];
+return `<path d="M${x} ${y}C${m} ${y} ${m} ${Y} ${X} ${Y}" fill="none" stroke="var(--${r?'red':'line'})" stroke-width="${r?6:4}"/>`}).join('')}
+${nodes.map(([n,v,x,y,r])=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="20" fill="var(--${r?'red':'box'})"/><text x="${x+24}" y="${y+44}" font-size="29" font-weight="500" fill="${r?'#fff':'var(--soft)'}">${n}</text><text x="${x+24}" y="${y+90}" font-size="42" font-weight="700" fill="${r?'#fff':'var(--ink)'}">${v}</text>`).join('')}
+<text x="0" y="545" font-size="31" fill="var(--soft)">Example: why did revenue drop?</text></svg>`;
+for(const e of document.querySelectorAll('.hero'))e.innerHTML=`<h1>Amin<br>Khorasani</h1><p>Data, AI and the products<br>built on them</p>${tree}`;
+// Poolak means sequin: rows of overlapping discs.
+let s='';for(let r=0;r<4;r++)for(let c=-1;c<9;c++)s=`<circle cx="${c*112+(r%2)*56+28}" cy="${r*74-34}" r="64" fill="${['#0f9f92','#0c8a7f','#12a89a'][(r*2+c+3)%3]}" stroke="#0d9488" stroke-width="5"/>`+s;
+document.querySelector('#poolak svg').innerHTML=s;
+// Streak's own contribution grid and greens.
+const g=['#2a4844','#2f6b53','#368a61','#43af74','#8fe3b2'];s='';
+for(let c=0;c<7;c++)for(let r=0;r<7;r++)s+=`<rect x="${c*51.5}" y="${r*51.5}" width="42" height="42" rx="10" fill="${g[Math.min(4,Math.max(0,Math.round(c*.55+((r*5+c*3)%7)/3-.6)))]}"/>`;
+document.querySelector('#streak svg').innerHTML=s;
+document.getElementById(location.hash.slice(1)).style.display=/hero/.test(location.hash)?'block':'flex';
+}
+</script>
